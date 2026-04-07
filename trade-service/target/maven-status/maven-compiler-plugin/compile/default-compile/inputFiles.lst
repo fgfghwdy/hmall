@@ -1,0 +1,17 @@
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\domain\vo\OrderVO.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\listener\PayStatusListener.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\mapper\OrderLogisticsMapper.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\domain\po\Order.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\impl\OrderLogisticsServiceImpl.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\IOrderLogisticsService.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\TradeApplication.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\mapper\OrderDetailMapper.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\domain\po\OrderDetail.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\mapper\OrderMapper.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\domain\dto\OrderFormDTO.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\IOrderDetailService.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\domain\po\OrderLogistics.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\impl\OrderServiceImpl.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\IOrderService.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\service\impl\OrderDetailServiceImpl.java
+E:\BaiduNetdiskDownload\hmall\trade-service\src\main\java\com\hmall\trade\controller\OrderController.java

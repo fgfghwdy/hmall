@@ -1,0 +1,6 @@
+com\hmall\getaway\config\AuthProperties.class
+com\hmall\getaway\filters\AuthGlobalFilter.class
+com\hmall\getaway\GatewayApplication.class
+com\hmall\getaway\config\JwtProperties.class
+com\hmall\getaway\config\SecurityConfig.class
+com\hmall\getaway\util\JwtTool.class
